@@ -1,0 +1,104 @@
+/* ================================================
+   styles.css — Ali Hassan's Homepage
+   ================================================ */
+
+/* --- BASE --- */
+body {
+  background-color: #ffffff;
+  color: #000000;
+  font-family: "Courier New", "Lucida Console", monospace;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- LINKS --- */
+a:link    { color: #0000ff; }
+a:visited { color: #551a8b; }
+a:hover   { color: #000000; text-decoration: none; }
+a:active  { color: #ff0000; }
+
+/* --- LAYOUT --- */
+.outer-table {
+  width: 80%;
+  border: 0;
+  margin: 0 auto;
+}
+.sidebar {
+  width: 20%;
+  vertical-align: top;
+}
+.main-content {
+  vertical-align: top;
+}
+
+/* --- HEADINGS --- */
+h1 {
+  text-align: center;
+  font-family: "Courier New", monospace;
+  font-size: 28px;
+  color: #000000;
+}
+h2 {
+  font-family: "Courier New", monospace;
+  color: #000000;
+}
+h3 {
+  text-align: center;
+  font-family: "Courier New", monospace;
+  color: #000000;
+}
+
+/* --- MARQUEE --- */
+marquee {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* --- HR DIVIDERS --- */
+hr {
+  border: none;
+  border-top: 1px solid #000000;
+}
+hr.wide {
+  width: 80%;
+}
+
+/* --- NAV SIDEBAR --- */
+.nav-box {
+  padding: 10px;
+}
+.nav-box a {
+  display: block;
+  margin: 2px 0;
+}
+
+/* --- FOOTER --- */
+.footer {
+  text-align: center;
+  font-size: 11px;
+}
+.footer a {
+  font-size: 11px;
+}
+
+/* --- PROJECT TEXT --- */
+.project-tags {
+  font-size: 12px;
+  font-style: italic;
+}
+
+/* --- LISTS --- */
+ul {
+  list-style-type: square;
+}
+ul li {
+  margin: 3px 0;
+}
+
+/* --- MISC --- */
+.contact-label {
+  font-weight: bold;
+}
+.last-updated {
+  font-size: 11px;
+}

@@ -2,44 +2,47 @@
 <html>
 <head>
   <title>Ali Hassan's Homepage</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body bgcolor="#ffffff" text="#000000" link="#0000ff" vlink="#551a8b" alink="#ff0000">
+<body>
 
 <center>
-  <h1>*** ALI HASSAN ***</h1>
-  <h3>Software Developer | Islamabad, Pakistan</h3>
-  <hr width="80%">
-  <marquee>Welcome to my homepage! | Open to new opportunities! | Based in Islamabad, Pakistan</marquee>
-  <hr width="80%">
+  <h1>ALI HASSAN</h1>
+  <h3>Android Platform Engineer | Islamabad, Pakistan</h3>
+  <hr class="wide">
+  <marquee>Welcome to my homepage! | Based in Islamabad, Pakistan</marquee>
+  <hr class="wide">
 </center>
 
 <br>
 
-<table width="80%" border="0" align="center">
+<table class="outer-table">
 <tr>
-<td valign="top" width="20%">
+<td class="sidebar">
 
-  <b><u>NAVIGATION</u></b>
-  <br><br>
-  &raquo; <a href="#about">About Me</a><br>
-  &raquo; <a href="#skills">Skills</a><br>
-  &raquo; <a href="#projects">Projects</a><br>
-  &raquo; <a href="#experience">Experience</a><br>
-  &raquo; <a href="#contact">Contact</a><br>
+  <div class="nav-box">
+    <b><u>NAVIGATION</u></b>
+    <br><br>
+    &raquo; <a href="#about">About Me</a><br>
+    &raquo; <a href="#skills">Skills</a><br>
+    &raquo; <a href="#projects">Projects</a><br>
+    &raquo; <a href="#experience">Experience</a><br>
+    &raquo; <a href="#contact">Contact</a><br>
+  </div>
 
   <br>
   <hr>
-  <small>
+  <div class="last-updated">
     Last updated:<br>
-    April 2026
+    May 2026
     <br><br>
     Best viewed in<br>
     Netscape Navigator<br>
     800x600
-  </small>
+  </div>
 
 </td>
-<td valign="top">
+<td class="main-content">
 
   <!-- ABOUT -->
   <a name="about"></a>
@@ -89,7 +92,7 @@
   queued commands: APK installs, reboots, log capture, kiosk mode. Includes a web dashboard
   with real-time device monitoring and bulk group operations.
   <br>
-  <small><i>Go, PostgreSQL, HTMX, Docker</i></small>
+  <span class="project-tags">Go, PostgreSQL, HTMX, Docker</span>
   <br><br>
 
   <b><a href="https://github.com/forgedynasties/mdm-client">AIO-MDM (Android Client)</a></b>
@@ -98,7 +101,7 @@
   server-issued commands, and reports telemetry. Built as a privileged system application
   integrated directly into the Android build.
   <br>
-  <small><i>Java, Android (AOSP)</i></small>
+  <span class="project-tags">Java, Android (AOSP)</span>
   <br><br>
 
   <b><a href="https://github.com/forgedynasties/flashpoint">Flashpoint</a></b>
@@ -106,16 +109,25 @@
   A QDL (Qualcomm Download) flashing application for provisioning custom AOSP devices.
   Automates the firmware flashing process for device deployment.
   <br>
-  <small><i>QDL, Fastboot, Python</i></small>
+  <span class="project-tags">QDL, Fastboot, Python</span>
   <br><br>
 
-  <b><a href="https://github.com/forgedynasties/wardrobe">Wardrobe</a> -- <a href="https://wardrobe.cd4li.space/">Live</a></b>
+  <b><a href="https://github.com/forgedynasties/wardrobe">Hangur</a> -- <a href="https://hangurapp.com/">Live at hangurapp.com</a></b>
   <br>
   A digital wardrobe manager. Catalog your clothes, build outfits, log daily wear, and
   browse stats and heatmaps. Features automatic background removal, color extraction,
   public shareable profiles, a wishlist, and AI outfit recommendations.
   <br>
-  <small><i>Go, Gin, Next.js, PostgreSQL, Cloudflare R2, Docker</i></small>
+  <span class="project-tags">Go, Gin, Next.js, PostgreSQL, Cloudflare R2, Docker</span>
+  <br><br>
+
+  <b><a href="https://prescribeandco.com/">Prescribe &amp; Co</a></b>
+  <br>
+  A clinical prescribing platform connecting prescribers, patients, and dispensers.
+  Multi-role web app with patient consultations, prescription management, pharmacy
+  fulfillment, and an admin dashboard.
+  <br>
+  <span class="project-tags">Next.js, TypeScript, PostgreSQL, Drizzle ORM</span>
   <br><br>
 
   <br>
@@ -125,8 +137,8 @@
   <h2>[ Work Experience ]</h2>
   <hr>
 
-  <b>Software Developer</b> -- AIOApp Inc., Islamabad<br>
-  <i>May 2025 - Present</i>
+  <b>Android Platform Engineer</b> -- AIOApp Inc., Islamabad<br>
+  <span class="project-tags">May 2025 - Present</span>
   <ul>
     <li>Building and maintaining an MDM (Mobile Device Management) dashboard for custom AOSP device fleets</li>
     <li>Developing a privileged Android system app (MDM client) that runs on managed devices</li>
@@ -135,9 +147,9 @@
   </ul>
 
   <b>Software Developer</b> -- Windsor Bathrooms, Remote<br>
-  <i>November 2024 - April 2025</i>
+  <span class="project-tags">November 2024 - April 2025</span>
   <ul>
-<li>Built automation systems for product listing and catalogue management</li>
+    <li>Built automation systems for product listing and catalogue management</li>
     <li>Integrated with the WooCommerce API to automate product syncing and updates</li>
   </ul>
 
@@ -154,19 +166,17 @@
 
   <p>Feel free to get in touch!</p>
 
-  <b>E-Mail:</b> <a href="mailto:ccdd4lii@gmail.com">ccdd4lii@gmail.com</a><br>
-  <b>GitHub:</b> <a href="https://github.com/forgedynasties">github.com/forgedynasties</a><br>
-  <b>Location:</b> Islamabad, Pakistan<br>
+  <span class="contact-label">E-Mail:</span> <a href="mailto:ccdd4lii@gmail.com">ccdd4lii@gmail.com</a><br>
+  <span class="contact-label">GitHub:</span> <a href="https://github.com/forgedynasties">github.com/forgedynasties</a><br>
+  <span class="contact-label">Location:</span> Islamabad, Pakistan<br>
 
   <br>
   <hr>
-  <center>
-    <small>
-      &copy; 2026 Ali Hassan. All rights reserved. |
-      <a href="mailto:ccdd4lii@gmail.com">E-mail me</a> |
-      No cookies. No tracking. Just HTML.
-    </small>
-  </center>
+  <div class="footer">
+    &copy; 2026 Ali Hassan. All rights reserved. |
+    <a href="mailto:ccdd4lii@gmail.com">E-mail me</a> |
+    No cookies. No tracking. Just HTML.
+  </div>
 
 </td>
 </tr>
