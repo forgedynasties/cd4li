@@ -1,187 +1,228 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-<html>
+<!DOCTYPE html>
+<!--
+    ali hassan · homepage v3
+    hand-typed html · no build step · no cookies
+-->
+<html lang="en">
 <head>
-  <title>Ali Hassan's Homepage</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ali Hassan &middot; Android Platform Engineer</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 </head>
 <body>
 
-<center>
-  <h1>ALI HASSAN</h1>
-  <h3>Android Platform Engineer | Islamabad, Pakistan</h3>
-  <hr class="wide">
-  <marquee>Welcome to my homepage! | Based in Islamabad, Pakistan</marquee>
-  <hr class="wide">
-</center>
+<div class="page">
 
-<br>
+  <header class="masthead">
+    <svg class="phone" width="42" height="72" viewBox="0 0 14 24" aria-hidden="true">
+      <g shape-rendering="crispEdges">
+        <rect x="10" y="0" width="1" height="4" fill="#333333"/>
+        <rect x="12" y="1" width="1" height="1" fill="#9bbc0f" class="sig"/>
+        <rect x="2"  y="4" width="10" height="19" fill="#333333"/>
+        <rect x="3"  y="5" width="8"  height="17" fill="#484848"/>
+        <rect x="5"  y="5" width="4"  height="1"  fill="#2a2a2a"/>
+        <rect x="4"  y="7" width="6"  height="5"  fill="#9bbc0f"/>
+        <rect x="5"  y="8" width="3"  height="1"  fill="#5c7208"/>
+        <rect x="5"  y="10" width="4" height="1"  fill="#5c7208"/>
+        <rect x="4"  y="14" width="1" height="1" fill="#b5b5b5"/>
+        <rect x="6"  y="14" width="1" height="1" fill="#b5b5b5"/>
+        <rect x="8"  y="14" width="1" height="1" fill="#b5b5b5"/>
+        <rect x="4"  y="16" width="1" height="1" fill="#b5b5b5"/>
+        <rect x="6"  y="16" width="1" height="1" fill="#b5b5b5"/>
+        <rect x="8"  y="16" width="1" height="1" fill="#b5b5b5"/>
+        <rect x="4"  y="18" width="1" height="1" fill="#b5b5b5"/>
+        <rect x="6"  y="18" width="1" height="1" fill="#b5b5b5"/>
+        <rect x="8"  y="18" width="1" height="1" fill="#b5b5b5"/>
+      </g>
+    </svg>
+    <div class="masthead-text">
+      <h1>Ali Hassan</h1>
+      <p class="tagline">android platform engineer &middot; islamabad, pakistan</p>
+    </div>
+  </header>
 
-<table class="outer-table">
-<tr>
-<td class="sidebar">
+  <nav class="nav">
+    <a href="#about">about</a> &middot;
+    <a href="#projects">projects</a> &middot;
+    <a href="#work">work</a> &middot;
+    <a href="#contact">contact</a>
+    <span class="nav-right"><a href="https://github.com/forgedynasties">github</a></span>
+  </nav>
 
-  <div class="nav-box">
-    <b><u>NAVIGATION</u></b>
-    <br><br>
-    &raquo; <a href="#about">About Me</a><br>
-    &raquo; <a href="#skills">Skills</a><br>
-    &raquo; <a href="#projects">Projects</a><br>
-    &raquo; <a href="#experience">Experience</a><br>
-    &raquo; <a href="#contact">Contact</a><br>
-  </div>
+  <section id="about">
+    <h2>About</h2>
+    <p>
+      Hello, and welcome to my corner of the web. I'm a software developer based in
+      Islamabad, Pakistan. I studied Computer Engineering at NUST and have been building
+      software professionally since 2024.
+    </p>
+    <p>
+      I work mostly on backend systems and Android/AOSP, but I enjoy jumping across the
+      stack. These days I build device management infrastructure and embedded Android
+      at AIOApp Inc.
+    </p>
+    <p class="tags">
+      go &middot; android/aosp &middot; java &middot; python &middot; linux &middot;
+      docker &middot; postgresql &middot; websockets &middot; rest apis &middot; git
+    </p>
+  </section>
 
-  <br>
-  <hr>
-  <div class="last-updated">
-    Last updated:<br>
-    May 2026
-    <br><br>
-    Best viewed in<br>
-    Netscape Navigator<br>
-    800x600
-  </div>
+  <section id="projects">
+    <h2>Projects</h2>
 
-</td>
-<td class="main-content">
+    <div class="project">
+      <p class="project-title">
+        <a href="https://github.com/forgedynasties/mdm">AIO-MDM</a>
+        <span class="project-sub">server &middot; <a href="https://mdm.dev.aioapp.com">live at mdm.dev.aioapp.com</a></span>
+        <span class="tags">go &middot; postgresql &middot; htmx &middot; docker</span>
+      </p>
+      <p>
+        A lightweight backend for managing fleets of custom AOSP devices. Devices poll in
+        with telemetry &mdash; battery, build version, installed apps &mdash; and receive queued
+        commands: APK installs, reboots, log capture, kiosk mode. Ships with a web dashboard
+        for real-time monitoring and bulk group operations.
+      </p>
+    </div>
 
-  <!-- ABOUT -->
-  <a name="about"></a>
-  <h2>[ About Me ]</h2>
-  <hr>
-  <p>
-    Hello and welcome to my homepage! My name is <b>Ali Hassan</b> and I am a software developer
-    based in <b>Islamabad, Pakistan</b>. I studied Computer Engineering at NUST and have been
-    building software professionally since 2024.
-  </p>
-  <p>
-    I work mostly on backend systems and Android/AOSP, but I enjoy jumping across the stack.
-    Currently working on device management infrastructure and embedded Android at AIOApp Inc.
-  </p>
+    <div class="project">
+      <p class="project-title">
+        <a href="https://github.com/forgedynasties/mdm-client">AIO-MDM</a>
+        <span class="project-sub">android client</span>
+        <span class="tags">java &middot; aosp</span>
+      </p>
+      <p>
+        The system app that runs on managed devices: check-ins, command execution, telemetry.
+        Built as a privileged application integrated directly into the Android build.
+      </p>
+    </div>
 
-  <br>
+    <div class="project">
+      <p class="project-title">
+        <a href="https://github.com/forgedynasties/flashpoint">Flashpoint</a>
+        <span class="tags">python &middot; qdl &middot; fastboot</span>
+      </p>
+      <p>
+        A QDL (Qualcomm Download) flashing tool for provisioning custom AOSP devices.
+        Automates firmware flashing for device deployment.
+      </p>
+    </div>
 
-  <!-- SKILLS -->
-  <a name="skills"></a>
-  <h2>[ Skills ]</h2>
-  <hr>
+    <div class="project">
+      <p class="project-title">
+        <a href="https://github.com/forgedynasties/wardrobe">Hangur</a>
+        <span class="project-sub"><a href="https://hangurapp.com/">live at hangurapp.com</a></span>
+        <span class="tags">go &middot; next.js &middot; postgresql</span>
+      </p>
+      <p>
+        A digital wardrobe manager: catalog your clothes, build outfits, log daily wear,
+        browse stats and heatmaps. Automatic background removal, color extraction, public
+        profiles, and AI outfit recommendations.
+      </p>
+    </div>
 
-  <ul>
-    <li>Go</li>
-    <li>WebSockets</li>
-    <li>Linux</li>
-    <li>Git</li>
-    <li>APIs (REST, HTTP)</li>
-    <li>AOSP (Android Open Source Project)</li>
-    <li>Android</li>
-    <li>Docker</li>
-    <li>Deployment</li>
-    <li>CORS</li>
-  </ul>
+    <div class="project">
+      <p class="project-title">
+        <b>Prescribe &amp; Co</b>
+        <span class="project-sub"><a href="https://prescribeandco.com/">live at prescribeandco.com</a></span>
+        <span class="tags">next.js &middot; typescript &middot; postgresql</span>
+      </p>
+      <p>
+        A clinical prescribing platform connecting prescribers, patients, and dispensers.
+        Multi-role web app with consultations, prescription management, pharmacy fulfillment,
+        and an admin dashboard.
+      </p>
+    </div>
+  </section>
 
-  <br>
+  <section id="work">
+    <h2>Work</h2>
 
-  <!-- PROJECTS -->
-  <a name="projects"></a>
-  <h2>[ Projects ]</h2>
-  <hr>
+    <div class="job">
+      <p class="job-title">
+        <b>Android Platform Engineer</b> &mdash; AIOApp Inc., Islamabad
+        <span class="tags">may 2025 &ndash; present</span>
+      </p>
+      <ul>
+        <li>Build and maintain an MDM dashboard for custom AOSP device fleets</li>
+        <li>Develop the privileged Android system app that runs on managed devices</li>
+        <li>Work on QDL flashing tooling (Flashpoint) for automated provisioning</li>
+        <li>Contribute AOSP framework and kernel modifications for in-house hardware</li>
+      </ul>
+    </div>
 
-  <b><a href="https://github.com/forgedynasties/mdm">AIO-MDM (Server)</a></b>
-  <br>
-  A lightweight backend system for managing fleets of custom AOSP Android devices.
-  Devices poll in to report telemetry (battery, build version, installed apps) and receive
-  queued commands: APK installs, reboots, log capture, kiosk mode. Includes a web dashboard
-  with real-time device monitoring and bulk group operations.
-  <br>
-  <span class="project-tags">Go, PostgreSQL, HTMX, Docker</span>
-  <br><br>
+    <div class="job">
+      <p class="job-title">
+        <b>Software Developer</b> &mdash; Windsor Bathrooms, Remote
+        <span class="tags">nov 2024 &ndash; apr 2025</span>
+      </p>
+      <ul>
+        <li>Built automation for product listing and catalogue management</li>
+        <li>Integrated the WooCommerce API for product syncing and updates</li>
+      </ul>
+    </div>
 
-  <b><a href="https://github.com/forgedynasties/mdm-client">AIO-MDM (Android Client)</a></b>
-  <br>
-  The AOSP system app that runs on managed devices. Handles device check-ins, executes
-  server-issued commands, and reports telemetry. Built as a privileged system application
-  integrated directly into the Android build.
-  <br>
-  <span class="project-tags">Java, Android (AOSP)</span>
-  <br><br>
+    <p class="edu">
+      <b>Education:</b> BE Computer Engineering &mdash; NUST, Islamabad &mdash; 2021&ndash;2025
+    </p>
+  </section>
 
-  <b><a href="https://github.com/forgedynasties/flashpoint">Flashpoint</a></b>
-  <br>
-  A QDL (Qualcomm Download) flashing application for provisioning custom AOSP devices.
-  Automates the firmware flashing process for device deployment.
-  <br>
-  <span class="project-tags">QDL, Fastboot, Python</span>
-  <br><br>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      <b>e-mail</b> &nbsp;<a href="mailto:ccdd4lii@gmail.com">ccdd4lii@gmail.com</a><br>
+      <b>github</b> &nbsp;<a href="https://github.com/forgedynasties">github.com/forgedynasties</a><br>
+      <b>location</b> &nbsp;islamabad, pakistan
+    </p>
+  </section>
 
-  <b><a href="https://github.com/forgedynasties/wardrobe">Hangur</a> -- <a href="https://hangurapp.com/">Live at hangurapp.com</a></b>
-  <br>
-  A digital wardrobe manager. Catalog your clothes, build outfits, log daily wear, and
-  browse stats and heatmaps. Features automatic background removal, color extraction,
-  public shareable profiles, a wishlist, and AI outfit recommendations.
-  <br>
-  <span class="project-tags">Go, Gin, Next.js, PostgreSQL, Cloudflare R2, Docker</span>
-  <br><br>
+  <footer class="footer">
+    <p class="badges">
+      <svg class="badge" width="88" height="31" viewBox="0 0 88 31" role="img" aria-label="Ali Hassan homepage badge">
+        <rect width="88" height="31" fill="#000000"/>
+        <rect x="1" y="1" width="86" height="29" fill="#1c1c1c"/>
+        <rect x="1" y="1" width="24" height="29" fill="#9bbc0f"/>
+        <g shape-rendering="crispEdges">
+          <rect x="15" y="6"  width="1" height="3" fill="#1c1c1c"/>
+          <rect x="9"  y="9"  width="8" height="15" fill="#1c1c1c"/>
+          <rect x="11" y="12" width="4" height="4"  fill="#9bbc0f"/>
+        </g>
+        <text x="55" y="14" text-anchor="middle" font-family="Verdana, sans-serif" font-size="7" font-weight="bold" fill="#ffffff">ALI HASSAN</text>
+        <text x="55" y="24" text-anchor="middle" font-family="Verdana, sans-serif" font-size="6" letter-spacing="1" fill="#9bbc0f">HOMEPAGE</text>
+      </svg>
+      <a href="https://go.dev" title="This site's projects are powered by Go">
+        <svg class="badge" width="88" height="31" viewBox="0 0 88 31" role="img" aria-label="Powered by Go badge">
+          <rect width="88" height="31" fill="#000000"/>
+          <rect x="1" y="1" width="86" height="29" fill="#006d91"/>
+          <rect x="1" y="1" width="86" height="1" fill="#3ba0c4"/>
+          <text x="44" y="13" text-anchor="middle" font-family="Verdana, sans-serif" font-size="6" letter-spacing="1" fill="#cdeffa">POWERED BY</text>
+          <text x="44" y="26" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10" font-weight="bold" fill="#ffffff">GO</text>
+        </svg>
+      </a>
+      <a href="https://source.android.com" title="Android Open Source Project">
+        <svg class="badge" width="88" height="31" viewBox="0 0 88 31" role="img" aria-label="AOSP inside badge">
+          <rect width="88" height="31" fill="#000000"/>
+          <rect x="1" y="1" width="86" height="29" fill="#efefe7"/>
+          <text x="44" y="15" text-anchor="middle" font-family="Verdana, sans-serif" font-size="10" font-weight="bold" fill="#333333">AOSP</text>
+          <text x="44" y="25" text-anchor="middle" font-family="Georgia, serif" font-size="9" font-style="italic" fill="#777777">inside</text>
+        </svg>
+      </a>
+      <svg class="badge" width="88" height="31" viewBox="0 0 88 31" role="img" aria-label="Hand-coded HTML badge">
+        <rect width="88" height="31" fill="#000000"/>
+        <rect x="1" y="1" width="86" height="29" fill="#005a9c"/>
+        <rect x="1" y="1" width="26" height="29" fill="#fdb827"/>
+        <text x="14" y="20" text-anchor="middle" font-family="'Courier New', monospace" font-size="11" font-weight="bold" fill="#005a9c">&lt;/&gt;</text>
+        <text x="57" y="13" text-anchor="middle" font-family="Verdana, sans-serif" font-size="6" fill="#bcd9ef">HAND-CODED</text>
+        <text x="57" y="25" text-anchor="middle" font-family="Verdana, sans-serif" font-size="9" font-weight="bold" fill="#ffffff">HTML</text>
+      </svg>
+    </p>
+    <p class="fine-print">
+      &copy; 2026 ali hassan &middot; no cookies, no tracking, just html &middot; last updated sep 2026
+    </p>
+  </footer>
 
-  <b><a href="https://prescribeandco.com/">Prescribe &amp; Co</a></b>
-  <br>
-  A clinical prescribing platform connecting prescribers, patients, and dispensers.
-  Multi-role web app with patient consultations, prescription management, pharmacy
-  fulfillment, and an admin dashboard.
-  <br>
-  <span class="project-tags">Next.js, TypeScript, PostgreSQL, Drizzle ORM</span>
-  <br><br>
-
-  <br>
-
-  <!-- EXPERIENCE -->
-  <a name="experience"></a>
-  <h2>[ Work Experience ]</h2>
-  <hr>
-
-  <b>Android Platform Engineer</b> -- AIOApp Inc., Islamabad<br>
-  <span class="project-tags">May 2025 - Present</span>
-  <ul>
-    <li>Building and maintaining an MDM (Mobile Device Management) dashboard for custom AOSP device fleets</li>
-    <li>Developing a privileged Android system app (MDM client) that runs on managed devices</li>
-    <li>Working on QDL flashing tooling (Flashpoint) for automated device provisioning</li>
-    <li>Contributing to AOSP framework and kernel modifications for in-house hardware</li>
-  </ul>
-
-  <b>Software Developer</b> -- Windsor Bathrooms, Remote<br>
-  <span class="project-tags">November 2024 - April 2025</span>
-  <ul>
-    <li>Built automation systems for product listing and catalogue management</li>
-    <li>Integrated with the WooCommerce API to automate product syncing and updates</li>
-  </ul>
-
-  <br>
-
-  <b>Education:</b><br>
-  BE Computer Engineering -- NUST, Islamabad -- 2021 to 2025
-  <br><br>
-
-  <!-- CONTACT -->
-  <a name="contact"></a>
-  <h2>[ Contact Me ]</h2>
-  <hr>
-
-  <p>Feel free to get in touch!</p>
-
-  <span class="contact-label">E-Mail:</span> <a href="mailto:ccdd4lii@gmail.com">ccdd4lii@gmail.com</a><br>
-  <span class="contact-label">GitHub:</span> <a href="https://github.com/forgedynasties">github.com/forgedynasties</a><br>
-  <span class="contact-label">Location:</span> Islamabad, Pakistan<br>
-
-  <br>
-  <hr>
-  <div class="footer">
-    &copy; 2026 Ali Hassan. All rights reserved. |
-    <a href="mailto:ccdd4lii@gmail.com">E-mail me</a> |
-    No cookies. No tracking. Just HTML.
-  </div>
-
-</td>
-</tr>
-</table>
+</div>
 
 </body>
 </html>

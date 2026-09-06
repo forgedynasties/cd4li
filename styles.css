@@ -1,104 +1,187 @@
 /* ================================================
-   styles.css — Ali Hassan's Homepage
+   styles.css — ali hassan · homepage v3
+   verdana, dotted rules, lcd green. that's it.
    ================================================ */
 
-/* --- BASE --- */
+/* --- base --- */
 body {
-  background-color: #ffffff;
-  color: #000000;
-  font-family: "Courier New", "Lucida Console", monospace;
+  background: #ffffff;
+  color: #1a1a1a;
+  font-family: Verdana, Geneva, sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
   margin: 0;
   padding: 0;
 }
 
-/* --- LINKS --- */
-a:link    { color: #0000ff; }
+::selection {
+  background: #9bbc0f;
+  color: #1a1a1a;
+}
+
+/* --- page --- */
+.page {
+  padding: 36px 5vw 24px;
+}
+
+/* --- links --- */
+a:link    { color: #0033cc; }
 a:visited { color: #551a8b; }
-a:hover   { color: #000000; text-decoration: none; }
+a:hover   { background: #ffff99; }
 a:active  { color: #ff0000; }
-
-/* --- LAYOUT --- */
-.outer-table {
-  width: 80%;
-  border: 0;
-  margin: 0 auto;
-}
-.sidebar {
-  width: 20%;
-  vertical-align: top;
-}
-.main-content {
-  vertical-align: top;
+a:focus-visible {
+  outline: 2px solid #0033cc;
+  outline-offset: 1px;
 }
 
-/* --- HEADINGS --- */
+/* --- masthead --- */
+.masthead {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.phone {
+  flex: none;
+}
 h1 {
-  text-align: center;
-  font-family: "Courier New", monospace;
-  font-size: 28px;
-  color: #000000;
+  font-size: 26px;
+  letter-spacing: -0.5px;
+  margin: 0;
+}
+.tagline {
+  font-size: 12px;
+  color: #767676;
+  margin: 2px 0 0;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+.sig {
+  animation: blink 1.4s steps(1) infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .sig { animation: none; }
+}
+
+/* --- nav --- */
+.nav {
+  border-top: 1px dotted #b5b5b5;
+  border-bottom: 1px dotted #b5b5b5;
+  padding: 7px 0;
+  margin: 18px 0 0;
+  font-size: 12px;
+  color: #b5b5b5;
+}
+.nav-right {
+  float: right;
+}
+
+/* --- sections --- */
+section {
+  padding: 6px 0 14px;
+}
+section + section {
+  border-top: 1px dotted #b5b5b5;
 }
 h2 {
-  font-family: "Courier New", monospace;
-  color: #000000;
-}
-h3 {
-  text-align: center;
-  font-family: "Courier New", monospace;
-  color: #000000;
-}
-
-/* --- MARQUEE --- */
-marquee {
-  font-weight: bold;
-  letter-spacing: 1px;
-}
-
-/* --- HR DIVIDERS --- */
-hr {
-  border: none;
-  border-top: 1px solid #000000;
-}
-hr.wide {
-  width: 80%;
-}
-
-/* --- NAV SIDEBAR --- */
-.nav-box {
-  padding: 10px;
-}
-.nav-box a {
-  display: block;
-  margin: 2px 0;
-}
-
-/* --- FOOTER --- */
-.footer {
-  text-align: center;
-  font-size: 11px;
-}
-.footer a {
-  font-size: 11px;
-}
-
-/* --- PROJECT TEXT --- */
-.project-tags {
   font-size: 12px;
-  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 16px 0 8px;
+}
+h2::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #9bbc0f;
+  margin-right: 9px;
+}
+p {
+  margin: 8px 0;
 }
 
-/* --- LISTS --- */
+/* --- small type --- */
+.tags {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 12px;
+  color: #767676;
+}
+
+/* --- projects --- */
+.project + .project {
+  border-top: 1px dotted #d8d8d8;
+  margin-top: 12px;
+  padding-top: 12px;
+}
+.project-title {
+  margin: 0 0 2px;
+}
+.project-title > a {
+  font-weight: bold;
+}
+.project-title .tags {
+  float: right;
+}
+.project-sub {
+  font-size: 12px;
+  color: #767676;
+}
+.project p {
+  margin: 2px 0 0;
+}
+
+/* --- work --- */
+.job-title {
+  margin: 14px 0 2px;
+}
+.job-title .tags {
+  display: block;
+}
 ul {
   list-style-type: square;
+  margin: 4px 0 12px;
+  padding-left: 22px;
 }
 ul li {
   margin: 3px 0;
 }
-
-/* --- MISC --- */
-.contact-label {
-  font-weight: bold;
+.edu {
+  margin-top: 16px;
 }
-.last-updated {
+
+/* --- footer --- */
+.footer {
+  border-top: 1px dotted #b5b5b5;
+  margin-top: 4px;
+  padding-top: 16px;
+  text-align: center;
+}
+.badges {
+  margin: 0 0 10px;
+}
+.badge {
+  vertical-align: middle;
+  margin: 0 3px;
+  image-rendering: pixelated;
+}
+.badges a:hover {
+  background: none;
+}
+.fine-print {
   font-size: 11px;
+  color: #999999;
+  margin: 0;
+}
+
+/* --- small screens --- */
+@media (max-width: 680px) {
+  .page {
+    padding: 24px 18px;
+  }
+  .project-title .tags {
+    float: none;
+    display: block;
+  }
 }
